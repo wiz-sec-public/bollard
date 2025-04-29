@@ -75,7 +75,8 @@ where
     ///  - `network`=(`<network id>` or `<network name>`)
     ///  - `publish`=(`<port>[/<proto>]`|`<startport-endport>`/`[<proto>]`)
     ///  - `since`=(`<container id>` or `<container name>`)
-    ///  - `status`=(`created`|`restarting`|`running`|`removing`|`paused`|`exited`|`dead`)
+    ///  -
+    ///  `status`=(`created`|`restarting`|`running`|`removing`|`paused`|`exited`|`dead`|`stopped`|`stopping`|`initializing`|`unknown`)
     ///  - `volume`=(`<volume name>` or `<mount point destination>`)
     #[serde(serialize_with = "crate::docker::serialize_as_json")]
     pub filters: HashMap<T, Vec<T>>,
